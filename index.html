@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArenMine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-index">
+
+<div class="content-shape"></div>
+<div class="particles" id="particles"></div>
+
+<nav class="top-bar">
+    <div class="nav-left">
+        <div class="nav-item" id="nav-main">
+            <span class="nav-label">Навигация <span class="arrow">▾</span></span>
+            <div class="nav-dropdown">
+                <a href="#info" class="nav-link">IP / Версия / Онлайн</a>
+                <a href="#how-to-join" class="nav-link">Как попасть на сервер</a>
+                <a href="#owners" class="nav-link">Администрация</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </div>
+        </div>
+        <div class="nav-item" id="nav-gameplay">
+            <span class="nav-label">Геймплей <span class="arrow">▾</span></span>
+            <div class="nav-dropdown">
+                <a href="gameplay.html#mechanics" class="nav-link">Механики сервера</a>
+                <a href="gameplay.html#crafts" class="nav-link">Кастомные крафты</a>
+                <a href="gameplay.html#enchants" class="nav-link">Зачарования</a>
+                <a href="gameplay.html#map" class="nav-link">Карта мира</a>
+            </div>
+        </div>
+        <div class="nav-item" id="nav-guides">
+            <span class="nav-label">Гайды <span class="arrow">▾</span></span>
+            <div class="nav-dropdown">
+                <a href="guides.html#server-rules" class="nav-link">Правила сервера</a>
+                <a href="guides.html#tg-rules" class="nav-link">Правила чата ТГ</a>
+                <a href="guides.html#mods" class="nav-link">Сборки модов</a>
+                <a href="guides.html#resourcepacks" class="nav-link">Ресурс паки</a>
+                <a href="guides.html#faq" class="nav-link">FAQ</a>
+                <a href="guides.html#changelog" class="nav-link">Обновления</a>
+            </div>
+        </div>
+    </div>
+    <div class="nav-icons">
+        <a href="https://discord.gg/X4yXTRjAX"><img src="discord.png" alt="Discord"></a>
+        <a href="https://t.me/arenminee"><img src="telegram.png" alt="Telegram"></a>
+        <!-- TODO: замените ссылку на реальный адрес магазина и добавьте файл иконки shop.png -->
+    </div>
+</nav>
+
+<div class="main-wrapper">
+
+    <header class="hero">
+        <img src="text_obvodka.png" alt="ARENMINE" class="hero-image">
+        <img src="season1.png" alt="Season 1" class="season-image">
+        <p class="subtitle">Здесь вы найдёте всё, что нужно знать о сервере.</p>
+    </header>
+
+    <section class="server-stats" id="info">
+        <div class="stats-row">
+            <div class="stat-card">
+                <p class="stat-label">IP сервера</p>
+                <p class="stat-value">arenmine.vanilla.cool</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Версия</p>
+                <p class="stat-value">1.21.11</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Онлайн</p>
+                <p class="stat-value" id="players-online">— / —</p>
+            </div>
+        </div>
+        <p class="stats-tagline">Мир, который не прощает лёгких путей. Выживай, исследуй и открывай то, чего не найдёшь на других ванильных серверах.</p>
+    </section>
+
+    <section class="content-block" id="how-to-join">
+        <h2 class="section-title">Как попасть на сервер?</h2>
+        <div class="section-divider"></div>
+        <ol class="join-steps">
+            <li>
+                <span class="step-number">1</span>
+                <p>Перейдите по ссылке в наш Telegram-канал. Зайдите в Анкетницу и заполните анкету по шаблону.</p>
+            </li>
+            <li>
+                <span class="step-number">2</span>
+                <p>Дождитесь ответа администрации на вашу заявку.</p>
+            </li>
+            <li>
+                <span class="step-number">3</span>
+                <p>В теме чата «Вайтлист» отправьте ваш игровой ник в Minecraft.</p>
+            </li>
+            <li>
+                <span class="step-number">4</span>
+                <p>После одобрения заявки введите наш IP сервера и подключайтесь.</p>
+            </li>
+            <li>
+                <span class="step-number">5</span>
+                <p>Играйте на здоровье!</p>
+            </li>
+        </ol>
+    </section>
+
+    <section class="admin-block" id="owners">
+        <h2 class="section-title">Администрация</h2>
+        <div class="section-divider"></div>
+        <p class="owner-role" style="margin-bottom:20px;">OWNERS</p>
+        <div class="owners-row">
+            <div class="owner-card">
+                <div class="owner-frame"><img src="eilisfon2.png" alt="Eilis"></div>
+                <p class="owner-name">Eilis</p>
+            </div>
+            <div class="owner-card">
+                <div class="owner-frame"><img src="xesfak1fon2.png" alt="xesfak1"></div>
+                <p class="owner-name">xesfak1</p>
+            </div>
+            <div class="owner-card">
+                <div class="owner-frame"><img src="itzFramesfon2.png" alt="ItzFrames"></div>
+                <p class="owner-name">ItzFrames</p>
+            </div>
+        </div>
+        <p class="owner-role" style="margin: 32px 0 16px;">TECH-ADMIN</p>
+        <div class="staff-row">
+            <div class="owner-card">
+                <div class="staff-frame"><img src="Duki4.png" alt="Ducki4"></div>
+                <p class="owner-name">Ducki4</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contacts">
+        <p class="footer-text">ArenMine — Создатель Eilis</p>
+        <div class="footer-icons">
+            <a href="https://discord.gg/X4yXTRjAX"><img src="discord.png" alt="Discord"></a>
+            <a href="https://t.me/arenminee"><img src="telegram.png" alt="Telegram"></a>
+            <!-- TODO: замените ссылку на реальный адрес магазина и добавьте файл иконки shop.png -->
+        </div>
+    </footer>
+
+</div>
+
+<button id="scrollTopBtn" class="hidden" aria-label="Наверх">
+    <img src="strelka.jpg" alt="">
+</button>
+
+<script>
+    // Частицы
+    const pc = document.getElementById('particles');
+    for (let i = 0; i < 100; i++) {
+        const p = document.createElement('div');
+        p.classList.add('particle');
+        const size = Math.random() * 3 + 1.5;
+        p.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-duration:${Math.random()*15+10}s;animation-delay:${Math.random()*10}s;`;
+        p.style.setProperty('--drift-x', `${(Math.random()-.5)*300}px`);
+        p.style.setProperty('--drift-y', `${(Math.random()-.5)*300}px`);
+        pc.appendChild(p);
+    }
+
+    // Навигация — клик
+    document.querySelectorAll('.nav-item').forEach(item => {
+        item.addEventListener('click', e => {
+            e.stopPropagation();
+            const isOpen = item.classList.contains('open');
+            document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('open'));
+            if (!isOpen) item.classList.add('open');
+        });
+    });
+
+    document.addEventListener('click', () => {
+        document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('open'));
+    });
+
+    // Плавный скролл по якорям
+    document.querySelectorAll('.nav-link[href^="#"]').forEach(link => {
+        link.addEventListener('click', e => {
+            e.preventDefault();
+            const target = document.querySelector(link.getAttribute('href'));
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+
+    // Онлайн
+    async function updateOnline() {
+        try {
+            const res = await fetch('https://api.mcsrvstat.us/3/arenmine.vanilla.cool');
+            const data = await res.json();
+            const el = document.getElementById('players-online');
+            el.textContent = data.online && data.players
+                ? `${data.players.online} / ${data.players.max}`
+                : 'офлайн';
+        } catch { document.getElementById('players-online').textContent = '—'; }
+    }
+    updateOnline();
+    setInterval(updateOnline, 60000);
+
+    // Кнопка наверх
+    const btn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => {
+        btn.classList.toggle('hidden', window.scrollY < 300);
+    });
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+
+</body>
+</html>
